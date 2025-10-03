@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo-list 🍒</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Todo-list 🍒</h1>
+        <p class="lead">Atur tugasmu dengan status rapi ✨</p>
+      </div>
+      <div class="filter-dropdown">
+        <button id="filterBtn" class="btn btn-filter">Filter ⬇</button>
+        <div id="filterMenu" class="dropdown hidden">
+          <button data-filter="all">📋 Semua</button>
+          <button data-filter="todo">⏳ Belum Dikerjakan</button>
+          <button data-filter="progress">🚧 In Progress</button>
+          <button data-filter="done">✅ Selesai</button>
+          <button data-filter="today">📅 Hari Ini</button>
+          <button data-filter="week">🗓 Minggu Ini</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="input-row">
+        <input type="text" id="taskInput" placeholder="Tulis tugas...">
+        <input type="date" id="taskDate">
+        <button class="btn btn-add" id="addBtn">+ Tambah</button>
+      </div>
+
+      <ul class="list" id="taskList"></ul>
+      <div class="meta"><span id="count">0 tugas</span></div>
+    </div>
+  </div>
+
+  <!-- Modal Popup -->
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <p id="modalMessage">Apakah kamu yakin?</p>
+      <div class="modal-actions">
+        <button id="cancelBtn" class="btn btn-cancel">Batal</button>
+        <button id="confirmBtn" class="btn btn-confirm">Ya</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
